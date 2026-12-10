@@ -2,7 +2,6 @@
 - 👀 I’m interested in gameing,singing,coding for game scripts
 - 🌱 I’m currently learning computer science 
 - 📫 How to reach me i am qatar reach out to me on instagram 
-- 😄 Pronouns: he/him
 - ⚡ Fun fact: “It turns out my life events have a weird sense of timing with movie releases. 
 
 When I graduated from college, there was a blockbuster with a graduation-themed twist, complete with cap-throwing choreography. Landed my first job? You guessed it; there’s a workplace comedy hitting theaters that day, perfectly mirroring the absurdity of adulting. 
